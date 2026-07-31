@@ -124,3 +124,8 @@ git -C D:\AI\codex-multi-agent-framework pull --ff-only
 
 项目特有的架构、命令和长期约束仍放在项目自己的 `AGENTS.md`、
 `ARCHITECTURE.md` 或模块级 `AGENTS.md` 中。
+
+## License
+
+本项目采用 [MIT License](LICENSE)，可以自由使用、修改和分发，但需保留原始版权与
+许可声明。
