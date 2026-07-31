@@ -1,5 +1,8 @@
 # Initial GitHub Publication Implementation Plan
 
+> 历史说明：本计划记录仓库首次以 private 形式发布时的实施过程；仓库随后改为 public，
+> 下方命令保留原始决策，不代表当前可见性。
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** 为当前设计仓库补充极简 README，并首次发布到私有 GitHub 仓库。

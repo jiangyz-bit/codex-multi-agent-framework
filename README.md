@@ -48,7 +48,8 @@ templates/run-status.md
 
 ### 1. Clone 仓库
 
-每台电脑都从同一个私有 GitHub 仓库 clone，不要手工复制 Skill 文件。
+每台电脑都从公开 GitHub 仓库 clone，不要手工复制 Skill 文件。只使用框架不需要成为
+仓库协作者。
 
 Windows 示例：
 
