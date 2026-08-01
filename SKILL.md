@@ -87,6 +87,14 @@ description: 面向 Codex 的轻量、风险自适应软件交付流程。仅在
 - 只有 finding 才创建 fixer；
 - fixer 完成后必须由 fresh reviewer 复审。
 
+模型选择规则：
+
+- 默认不固定子 Agent 的模型或 reasoning effort，让 Codex 根据工作单元复杂度、模型
+  可用性、速度与成本自行选择；
+- 用户、项目或任务明确指定时，严格遵循其模型与 reasoning effort；
+- 安全、高风险、复杂状态机或最终裁决优先使用当前可用的高质量模型和 high reasoning；
+  不得以模型能力替代测试、审查或真实平台证据。
+
 只有同时满足以下条件才并行 writer：
 
 - 使用独立 worktree；
